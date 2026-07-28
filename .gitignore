@@ -1,0 +1,22 @@
+# --- Large Video Files & Proxies ---
+*.mp4
+*.mkv
+*.mov
+*.avi
+clips_list.txt
+
+# --- Python Environment & Caches ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+ENV/
+
+# --- Operating System Files ---
+.DS_Store
+Thumbs.db
+
+# --- IDE Settings ---
+.vscode/
